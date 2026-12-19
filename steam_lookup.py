@@ -316,7 +316,7 @@ def get_steamspy_data(appid: int) -> Optional[dict]:
             t in tag_names for t in ("co-op", "online co-op", "lan co-op", "local co-op")
         )
 
-    return ("ok", result)
+    return result
 
 
 def get_store_details(appid: int) -> Optional[dict]:
@@ -389,7 +389,7 @@ def lookup_game(game_id: int, game_title: str) -> Optional[dict]:
         result["review_count"],
         result["players_estimate"],
     )
-    return ("ok", result)
+    return result
 
 
 def get_store_details(appid: int) -> Optional[dict]:
