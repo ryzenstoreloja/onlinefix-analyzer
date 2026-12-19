@@ -1,6 +1,10 @@
 name: Deploy to GitHub Pages
 
 on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 env:
